@@ -1,0 +1,20 @@
+package com.duoc.plataforma.dto;
+
+import java.time.LocalDateTime;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ResumenInscripcionMessage {
+
+	private Long inscripcionId;
+	private String nombreAlumno;
+	private String correoAlumno;
+	private String nombreCurso;
+	private LocalDateTime fechaInscripcion;
+	private String estado;
+}

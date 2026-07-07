@@ -1,0 +1,12 @@
+.env
+**/.env
+target/
+**/target/
+.vscode/
+**/.vscode/
+.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
+.github/modernize/
